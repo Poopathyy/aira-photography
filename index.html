@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#F7F1E8">
+
+    <title>Aira Photography | Capturing Moments</title>
+    <meta name="description" content="Aira Photography - Photography and creative content services.">
+
+    <!-- Social sharing (replace the URLs with your real domain once live) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Aira Photography | Capturing Moments">
+    <meta property="og:description" content="Photography and creative content. Every frame tells a story.">
+    <!-- Replace "images/og-image.png" with the full web address (https://yourdomain.com/images/og-image.png) once the site is live -->
+    <meta property="og:image" content="images/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Favicon and app icons -->
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&family=Noto+Serif+Tamil:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <a href="#home" class="logo">
+            <img src="images/logo.png" alt="Aira Photography">
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="navbar">
+            ☰
+        </button>
+
+        <nav class="navbar" id="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#gallery">Portfolio</a>
+            <a href="#services">Services</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#contact" class="header-btn">Let's Talk</a>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <!-- "Vanakkam" = welcome / greeting. Edit or remove if you prefer. -->
+            <p class="tamil-greeting" lang="ta">வணக்கம்</p>
+
+            <p class="subtitle">PHOTOGRAPHY &amp; CREATIVE CONTENT</p>
+
+            <h1>
+                Capturing Moments.<br>
+                Creating Memories.
+            </h1>
+
+            <p class="description">
+                Every frame tells a story.
+                Let’s make yours unforgettable.
+            </p>
+
+            <a href="#gallery" class="hero-btn">Explore More</a>
+
+        </div>
+
+        <a href="#about" class="scroll-down" aria-label="Scroll down"><span></span></a>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about reveal" id="about">
+
+        <div class="about-inner">
+
+            <!-- Add your photo as images/about.jpg. If the file is missing, this block is hidden automatically. -->
+            <div class="about-photo">
+                <img src="images/about.jpg" alt="Describe your About photo here" loading="lazy">
+            </div>
+
+            <div class="about-text">
+
+                <p class="section-label">OUR STORY</p>
+
+                <h2>Behind Every <em>Beautiful</em> Moment</h2>
+
+                <p>
+                    At Aira Photography, we believe every moment
+                    deserves to be remembered. Through photography
+                    and creative content, we turn moments into
+                    timeless memories.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- GALLERY SECTION -->
+    <section class="gallery reveal" id="gallery">
+
+        <p class="section-label">OUR PORTFOLIO</p>
+
+        <h2>Captured <em>Moments</em></h2>
+
+        <p>Explore our selected photography collections.</p>
+
+        <!-- Filter buttons -->
+        <div class="gallery-filters" role="group" aria-label="Filter portfolio">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="weddings">Weddings</button>
+            <button class="filter-btn" data-filter="portraits">Portraits</button>
+            <button class="filter-btn" data-filter="events">Events</button>
+        </div>
+
+        <!--
+            Add your own photos: copy a <figure> block, change the image file,
+            the data-category (weddings / portraits / events) and the alt text.
+            Items whose image file is missing are hidden automatically.
+        -->
+        <div class="gallery-container">
+
+            <figure class="gallery-item" data-category="weddings">
+                <img src="images/photo1.jpg" alt="Describe photo 1 here" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item" data-category="portraits">
+                <img src="images/photo2.jpg" alt="Describe photo 2 here" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item" data-category="events">
+                <img src="images/photo3.jpg" alt="Describe photo 3 here" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item" data-category="weddings">
+                <img src="images/photo4.jpg" alt="Describe photo 4 here" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item" data-category="portraits">
+                <img src="images/photo5.jpg" alt="Describe photo 5 here" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item" data-category="events">
+                <img src="images/photo6.jpg" alt="Describe photo 6 here" loading="lazy">
+            </figure>
+
+        </div>
+
+    </section>
+
+
+    <!-- SERVICES SECTION (edit the services to match what you offer) -->
+    <section class="services reveal" id="services">
+
+        <p class="section-label">WHAT WE OFFER</p>
+
+        <h2>Our <em>Services</em></h2>
+
+        <p class="services-intro">Thoughtfully captured, beautifully delivered.</p>
+
+        <div class="services-grid">
+
+            <article class="service-card">
+                <span class="service-num">01</span>
+                <h3>Weddings</h3>
+                <p>Full-day coverage of your ceremony and celebration, told as a timeless story.</p>
+                <a href="#contact" class="service-link" data-type="Wedding">Enquire</a>
+            </article>
+
+            <article class="service-card">
+                <span class="service-num">02</span>
+                <h3>Portraits</h3>
+                <p>Individual, couple and family sessions with a natural, relaxed feel.</p>
+                <a href="#contact" class="service-link" data-type="Portrait">Enquire</a>
+            </article>
+
+            <article class="service-card">
+                <span class="service-num">03</span>
+                <h3>Events</h3>
+                <p>Birthdays, graduations and special occasions, captured candidly.</p>
+                <a href="#contact" class="service-link" data-type="Event">Enquire</a>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- TESTIMONIALS (replace the placeholder text with real client words) -->
+    <section class="testimonials reveal" id="testimonials">
+
+        <p class="section-label">KIND WORDS</p>
+
+        <h2>Words From Our <em>Clients</em></h2>
+
+        <div class="testimonials-grid">
+
+            <blockquote class="testimonial">
+                <p>Replace this with a real client testimonial.</p>
+                <cite>Client name, Event type</cite>
+            </blockquote>
+
+            <blockquote class="testimonial">
+                <p>Replace this with a real client testimonial.</p>
+                <cite>Client name, Event type</cite>
+            </blockquote>
+
+            <blockquote class="testimonial">
+                <p>Replace this with a real client testimonial.</p>
+                <cite>Client name, Event type</cite>
+            </blockquote>
+
+        </div>
+
+    </section>
+
+
+    <!-- FAQ SECTION (edit the answers to match how you work) -->
+    <section class="faq reveal" id="faq">
+
+        <p class="section-label">GOOD TO KNOW</p>
+
+        <h2>Frequently <em>Asked</em></h2>
+
+        <div class="faq-list">
+
+            <details>
+                <summary>How far ahead should I book?</summary>
+                <p>Popular dates fill up quickly, so we recommend reaching out as early as you can. Message us with your date and we will confirm availability.</p>
+            </details>
+
+            <details>
+                <summary>How long until I receive my photos?</summary>
+                <p>Delivery time depends on the type and size of the shoot. We will share an estimated timeline when you book.</p>
+            </details>
+
+            <details>
+                <summary>Do you travel for shoots?</summary>
+                <p>Share your location and we will let you know what is possible, along with any travel arrangements.</p>
+            </details>
+
+            <details>
+                <summary>How do I make a booking?</summary>
+                <p>Send us a message on WhatsApp or use the enquiry form below. We will reply with availability and the next steps.</p>
+            </details>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="contact reveal" id="contact">
+
+        <p class="section-label">LET'S CONNECT</p>
+
+        <h2>Let's Create Something <em>Beautiful</em></h2>
+
+        <p>Have a project or special moment in mind?</p>
+
+        <!-- Sends the enquiry to WhatsApp. Replace the number in data-whatsapp and in the links (country code, no + or spaces). -->
+        <form class="enquiry-form" id="enquiry-form" data-whatsapp="60123456789">
+
+            <div class="form-row">
+                <input type="text" id="enq-name" name="name" placeholder="Your name" required aria-label="Your name">
+
+                <select id="enq-type" name="type" required aria-label="Type of shoot">
+                    <option value="" disabled selected>Type of shoot</option>
+                    <option>Wedding</option>
+                    <option>Portrait</option>
+                    <option>Event</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <input type="text" id="enq-date" name="date" placeholder="Preferred date" aria-label="Preferred date" onfocus="this.type='date'" onblur="if(!this.value)this.type='text'">
+            </div>
+
+            <textarea id="enq-message" name="message" rows="4" placeholder="Tell us about your moment" aria-label="Message"></textarea>
+
+            <button type="submit" class="contact-btn">Send Enquiry via WhatsApp</button>
+
+        </form>
+
+        <p class="contact-alt">Or message us directly</p>
+
+        <div class="social-links">
+
+            <a href="https://wa.me/60123456789"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="WhatsApp"
+               title="WhatsApp">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                </svg>
+            </a>
+
+            <a href="https://www.instagram.com/_airaphotography_/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Instagram"
+               title="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="5"/>
+                    <circle cx="12" cy="12" r="4"/>
+                    <circle cx="17.5" cy="6.5" r="0.7" fill="currentColor" stroke="none"/>
+                </svg>
+            </a>
+
+            <a href="https://www.threads.com/@_airaphotography"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Threads"
+               title="Threads">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/>
+                </svg>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-inner">
+
+            <div class="footer-brand">
+                <h3>Aira Photography</h3>
+                <p>
+                    Photography and creative content, crafted with care.
+                    Every frame tells a story, and we would love to tell yours.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#gallery">Portfolio</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Connect</h4>
+                <ul>
+                    <li class="footer-social">
+                        <a href="https://wa.me/60123456789" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.instagram.com/_airaphotography_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="3" y="3" width="18" height="18" rx="5"/>
+                                <circle cx="12" cy="12" r="4"/>
+                                <circle cx="17.5" cy="6.5" r="0.7" fill="currentColor" stroke="none"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.threads.com/@_airaphotography" target="_blank" rel="noopener noreferrer" aria-label="Threads" title="Threads">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Aira Photography. All Rights Reserved.</p>
+            <a href="#home" class="back-to-top">Back to top ↑</a>
+        </div>
+
+    </footer>
+
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+    <a href="https://wa.me/60123456789" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp" title="Chat on WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+        </svg>
+    </a>
+
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+        <button class="lightbox-close" id="lightbox-close" aria-label="Close">✕</button>
+        <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous photo">‹</button>
+        <img id="lightbox-img" src="" alt="">
+        <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next photo">›</button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
